@@ -1,0 +1,346 @@
+[debug] [2026-04-09T15:01:21.630Z] ----------------------------------------------------------------------
+[debug] [2026-04-09T15:01:21.637Z] Command:       /Users/luisromo/.nvm/versions/node/v24.14.1/bin/node /Users/luisromo/.nvm/versions/node/v24.14.1/bin/firebase deploy
+[debug] [2026-04-09T15:01:21.637Z] CLI Version:   15.13.0
+[debug] [2026-04-09T15:01:21.637Z] Platform:      darwin
+[debug] [2026-04-09T15:01:21.637Z] Node Version:  v24.14.1
+[debug] [2026-04-09T15:01:21.637Z] Time:          Thu Apr 09 2026 09:01:21 GMT-0600 (Central Standard Time)
+[debug] [2026-04-09T15:01:21.637Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-04-09T15:01:22.454Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-04-09T15:01:22.455Z] > authorizing via signed-in user (lromo650@gmail.com)
+[debug] [2026-04-09T15:01:22.455Z] [iam] checking project control-tareas-5b-1868c for permissions ["cloudsql.databases.create","cloudsql.databases.update","cloudsql.instances.connect","cloudsql.instances.create","cloudsql.instances.get","cloudsql.instances.list","cloudsql.instances.update","cloudsql.users.create","firebase.projects.get","firebasedataconnect.connectors.create","firebasedataconnect.connectors.delete","firebasedataconnect.connectors.list","firebasedataconnect.connectors.update","firebasedataconnect.operations.get","firebasedataconnect.schemas.create","firebasedataconnect.schemas.delete","firebasedataconnect.schemas.list","firebasedataconnect.schemas.update","firebasedataconnect.services.create","firebasedataconnect.services.delete","firebasedataconnect.services.list","firebasedataconnect.services.update","firebasehosting.sites.update"]
+[debug] [2026-04-09T15:01:22.455Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:22.456Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:22.456Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/control-tareas-5b-1868c:testIamPermissions [none]
+[debug] [2026-04-09T15:01:22.456Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/control-tareas-5b-1868c:testIamPermissions  x-goog-user-project=control-tareas-5b-1868c
+[debug] [2026-04-09T15:01:22.456Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/control-tareas-5b-1868c:testIamPermissions {"permissions":["cloudsql.databases.create","cloudsql.databases.update","cloudsql.instances.connect","cloudsql.instances.create","cloudsql.instances.get","cloudsql.instances.list","cloudsql.instances.update","cloudsql.users.create","firebase.projects.get","firebasedataconnect.connectors.create","firebasedataconnect.connectors.delete","firebasedataconnect.connectors.list","firebasedataconnect.connectors.update","firebasedataconnect.operations.get","firebasedataconnect.schemas.create","firebasedataconnect.schemas.delete","firebasedataconnect.schemas.list","firebasedataconnect.schemas.update","firebasedataconnect.services.create","firebasedataconnect.services.delete","firebasedataconnect.services.list","firebasedataconnect.services.update","firebasehosting.sites.update"]}
+[debug] [2026-04-09T15:01:22.824Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/control-tareas-5b-1868c:testIamPermissions 200
+[debug] [2026-04-09T15:01:22.825Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/control-tareas-5b-1868c:testIamPermissions {"permissions":["cloudsql.databases.create","cloudsql.databases.update","cloudsql.instances.connect","cloudsql.instances.create","cloudsql.instances.get","cloudsql.instances.list","cloudsql.instances.update","cloudsql.users.create","firebase.projects.get","firebasedataconnect.connectors.create","firebasedataconnect.connectors.delete","firebasedataconnect.connectors.list","firebasedataconnect.connectors.update","firebasedataconnect.operations.get","firebasedataconnect.schemas.create","firebasedataconnect.schemas.delete","firebasedataconnect.schemas.list","firebasedataconnect.schemas.update","firebasedataconnect.services.create","firebasedataconnect.services.delete","firebasedataconnect.services.list","firebasedataconnect.services.update","firebasehosting.sites.update"]}
+[debug] [2026-04-09T15:01:22.825Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:22.826Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:22.826Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/control-tareas-5b-1868c [none]
+[debug] [2026-04-09T15:01:23.227Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/control-tareas-5b-1868c 200
+[debug] [2026-04-09T15:01:23.227Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/control-tareas-5b-1868c {"projectId":"control-tareas-5b-1868c","projectNumber":"189683109945","displayName":"control-tareas-5B","name":"projects/control-tareas-5b-1868c","resources":{"hostingSite":"control-tareas-5b-1868c","realtimeDatabaseInstance":"control-tareas-5b-1868c-default-rtdb"},"state":"ACTIVE","etag":"1_6d7b5068-92fe-49b8-97d2-f5057ad15de1"}
+[info] 
+[info] === Deploying to 'control-tareas-5b-1868c'...
+[info] 
+[info] i  deploying hosting, dataconnect 
+[debug] [2026-04-09T15:01:23.231Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:23.231Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:23.231Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/control-tareas-5b-1868c/versions [none]
+[debug] [2026-04-09T15:01:23.231Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/control-tareas-5b-1868c/versions {"status":"CREATED","labels":{"deployment-tool":"cli-firebase"}}
+[debug] [2026-04-09T15:01:25.006Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/control-tareas-5b-1868c/versions 200
+[debug] [2026-04-09T15:01:25.006Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/control-tareas-5b-1868c/versions {"name":"projects/189683109945/sites/control-tareas-5b-1868c/versions/3c4625e7bd9e69d7","status":"CREATED","config":{},"labels":{"deployment-tool":"cli-firebase"}}
+[info] i  dataconnect: ensuring required API firebasedataconnect.googleapis.com is enabled... 
+[info] i  dataconnect: ensuring required API sqladmin.googleapis.com is enabled... 
+[debug] [2026-04-09T15:01:25.037Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:25.037Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:25.037Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/control-tareas-5b-1868c/billingInfo [none]
+[debug] [2026-04-09T15:01:25.384Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/control-tareas-5b-1868c/billingInfo 200
+[debug] [2026-04-09T15:01:25.384Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/control-tareas-5b-1868c/billingInfo {"name":"projects/control-tareas-5b-1868c/billingInfo","projectId":"control-tareas-5b-1868c","billingAccountName":"","billingEnabled":false}
+[debug] [2026-04-09T15:01:25.385Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:25.385Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:25.385Z] >>> [apiv2][query] GET https://mobilesdk-pa.googleapis.com/v1/accessmanagement/tos:getStatus [none]
+[debug] [2026-04-09T15:01:25.764Z] <<< [apiv2][status] GET https://mobilesdk-pa.googleapis.com/v1/accessmanagement/tos:getStatus 200
+[debug] [2026-04-09T15:01:25.765Z] <<< [apiv2][body] GET https://mobilesdk-pa.googleapis.com/v1/accessmanagement/tos:getStatus {"overallStatus":"ACCEPTED","uTosStatus":{"tos":{"id":"firebase","tosId":"FIREBASE_UNIVERSAL"},"status":"ACCEPTED","acceptedVersion":7},"childTosStatus":[{"tos":{"id":"cloud","tosId":"CLOUD_PLATFORM"},"status":"ACCEPTED","acceptedVersion":39},{"tos":{"id":"firebase_b2b","tosId":"FIREBASE_B2B"},"status":"ACCEPTED","acceptedVersion":1},{"tos":{"id":"universal","tosId":"GOOGLE_APIS"},"status":"ACCEPTED","acceptedVersion":6}],"termsUrl":"https://firebase.google.com/terms","perServiceStatus":[{"tosId":"APP_CHECK","serviceStatus":{"tos":{"id":"app_check","tosId":"APP_CHECK"},"status":"ACCEPTED","acceptedVersion":3}},{"tosId":"APP_HOSTING_TOS","serviceStatus":{"tos":{"id":"app_hosting","tosId":"APP_HOSTING_TOS"},"status":"ACCEPTED","acceptedVersion":3}},{"tosId":"FIREBASE_DATA_CONNECT","serviceStatus":{"tos":{"id":"data_connect","tosId":"FIREBASE_DATA_CONNECT"},"status":"ACCEPTED","acceptedVersion":3}},{"tosId":"CORE_APPS","serviceStatus":{"tos":{"id":"core_apps","tosId":"CORE_APPS"},"status":"ACCEPTED","acceptedVersion":1}},{"tosId":"VERTEX_AI_IN_FIREBASE","serviceStatus":{"tos":{"id":"vertex_ai_in_firebase","tosId":"VERTEX_AI_IN_FIREBASE"},"status":"ACCEPTED","acceptedVersion":2}},{"tosId":"FIREBASE_CRASHLYTICS_APP_DISTRIBUTION","serviceStatus":{"tos":{"id":"firebase_crashlytics_app_distribution","tosId":"FIREBASE_CRASHLYTICS_APP_DISTRIBUTION"},"status":"ACCEPTED","acceptedVersion":4}},{"tosId":"GENERATIVE_LANGUAGE","serviceStatus":{"tos":{"id":"generative-language-api","tosId":"GENERATIVE_LANGUAGE"},"status":"ACCEPTED","acceptedVersion":3}}]}
+[debug] [2026-04-09T15:01:25.766Z] defaultcredentials: writing to file /Users/luisromo/.config/firebase/lromo650_gmail_com_application_default_credentials.json
+[debug] [2026-04-09T15:01:26.752Z] W0409 09:01:26.593535    3637 deployed.go:102] resource is not found: https://firebasedataconnect.googleapis.com/v1/projects/control-tareas-5b-1868c/locations/us-central1/services/tareas-app-5b/schemas?fields=schemas.name,schemas.source
+W0409 09:01:26.707309    3637 deployed.go:102] resource is not found: https://firebasedataconnect.googleapis.com/v1/projects/control-tareas-5b-1868c/locations/us-central1/services/tareas-app-5b/connectors/example
+I0409 09:01:26.740887    3637 control.go:100] [projects/emulator/locations/emulator/services/tareas-app-5b c6df] UpdateResources(): done
+Main schema: sources: schema/schema.gql [1992B] 
+Connector "example": sources: example/mutations.gql [1243B] example/queries.gql [1801B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"W0409 09:01:26.593535    3637 deployed.go:102] resource is not found: https://firebasedataconnect.googleapis.com/v1/projects/control-tareas-5b-1868c/locations/us-central1/services/tareas-app-5b/schemas?fields=schemas.name,schemas.source\nW0409 09:01:26.707309    3637 deployed.go:102] resource is not found: https://firebasedataconnect.googleapis.com/v1/projects/control-tareas-5b-1868c/locations/us-central1/services/tareas-app-5b/connectors/example\nI0409 09:01:26.740887    3637 control.go:100] [projects/emulator/locations/emulator/services/tareas-app-5b c6df] UpdateResources(): done\nMain schema: sources: schema/schema.gql [1992B] \nConnector \"example\": sources: example/mutations.gql [1243B] example/queries.gql [1801B] \n"}}
+[info] i  dataconnect: Successfully compiled schema and connectors 
+[debug] [2026-04-09T15:01:26.753Z] {
+  "serviceInfos": [
+    {
+      "serviceName": "projects/control-tareas-5b-1868c/locations/us-central1/services/tareas-app-5b",
+      "sourceDirectory": "/Users/luisromo/angular-projects/tareas-app-5b/dataconnect",
+      "schemas": [
+        {
+          "name": "projects/control-tareas-5b-1868c/locations/us-central1/services/tareas-app-5b/schemas/main",
+          "datasources": [
+            {
+              "postgresql": {
+                "database": "fdcdb",
+                "cloudSql": {
+                  "instance": "projects/control-tareas-5b-1868c/locations/us-central1/instances/tareas-app-5b-fdc"
+                }
+              }
+            }
+          ],
+          "source": {
+            "files": [
+              {
+                "path": "schema.gql",
+                "content": "# Example schema for simple movie review app\n\n# User table is keyed by Firebase Auth UID.\ntype User @table {\n  # `@default(expr: \"auth.uid\")` sets it to Firebase Auth UID during insert and upsert.\n  id: String! @default(expr: \"auth.uid\")\n  username: String! @col(dataType: \"varchar(50)\")\n  # The `user: User!` field in the Review table generates the following one-to-many query field.\n  #  reviews_on_user: [Review!]!\n  # The `Review` join table the following many-to-many query field.\n  #  movies_via_Review: [Movie!]!\n}\n\n# Movie is keyed by a randomly generated UUID.\ntype Movie @table {\n  # If you do not pass a 'key' to `@table`, Data Connect automatically adds the following 'id' column.\n  # Feel free to uncomment and customize it.\n  #  id: UUID! @default(expr: \"uuidV4()\")\n  title: String!\n  imageUrl: String!\n  genre: String\n}\n\n# MovieMetadata is a metadata attached to a Movie.\n# Movie <-> MovieMetadata is a one-to-one relationship\ntype MovieMetadata @table {\n  # @unique ensures each Movie can only one MovieMetadata.\n  movie: Movie! @unique\n  # The movie field adds the following foreign key field. Feel free to uncomment and customize it.\n  #  movieId: UUID!\n  rating: Float\n  releaseYear: Int\n  description: String\n}\n\n# Reviews is a join table between User and Movie.\n# It has a composite primary keys `userUid` and `movieId`.\n# A user can leave reviews for many movies. A movie can have reviews from many users.\n# User  <-> Review is a one-to-many relationship\n# Movie <-> Review is a one-to-many relationship\n# Movie <-> User is a many-to-many relationship\ntype Review @table(name: \"Reviews\", key: [\"movie\", \"user\"]) {\n  user: User!\n  # The user field adds the following foreign key field. Feel free to uncomment and customize it.\n  #  userUid: String!\n  movie: Movie!\n  # The movie field adds the following foreign key field. Feel free to uncomment and customize it.\n  #  movieId: UUID!\n  rating: Int\n  reviewText: String\n  reviewDate: Date! @default(expr: \"request.time\")\n}\n"
+              }
+            ]
+          }
+        }
+      ],
+      "dataConnectYaml": {
+        "specVersion": "v1",
+        "serviceId": "tareas-app-5b",
+        "location": "us-central1",
+        "schemas": [
+          {
+            "source": "./schema",
+            "datasource": {
+              "postgresql": {
+                "database": "fdcdb",
+                "cloudSql": {
+                  "instanceId": "tareas-app-5b-fdc"
+                }
+              }
+            }
+          }
+        ],
+        "connectorDirs": [
+          "./example"
+        ]
+      },
+      "connectorInfo": [
+        {
+          "directory": "/Users/luisromo/angular-projects/tareas-app-5b/dataconnect/example",
+          "connectorYaml": {
+            "connectorId": "example",
+            "generate": {
+              "javascriptSdk": [
+                {
+                  "outputDir": "../../src/dataconnect-generated",
+                  "package": "@dataconnect/generated",
+                  "packageJsonDir": "../..",
+                  "react": false,
+                  "angular": true
+                }
+              ]
+            }
+          },
+          "connector": {
+            "name": "projects/control-tareas-5b-1868c/locations/us-central1/services/tareas-app-5b/connectors/example",
+            "source": {
+              "files": [
+                {
+                  "path": "queries.gql",
+                  "content": "# Example queries for a simple movie app.\n\n# @auth() directives control who can call each operation.\n# Anyone should be able to list all movies, so the auth level is set to PUBLIC\nquery ListMovies @auth(level: PUBLIC, insecureReason: \"Anyone can list all movies.\") {\n  movies {\n    id\n    title\n    imageUrl\n    genre\n  }\n}\n\n# List all users, only admins should be able to list all users, so we use NO_ACCESS\nquery ListUsers @auth(level: NO_ACCESS) {\n  users {\n    id\n    username\n  }\n}\n\n# Logged in users can list all their reviews and movie titles associated with the review\n# Since the query uses the uid of the current authenticated user, we set auth level to USER\nquery ListUserReviews @auth(level: USER) {\n  user(key: { id_expr: \"auth.uid\" }) {\n    id\n    username\n    # <field>_on_<foreign_key_field> makes it easy to grab info from another table\n    # Here, we use it to grab all the reviews written by the user.\n    reviews: reviews_on_user {\n      rating\n      reviewDate\n      reviewText\n      movie {\n        id\n        title\n      }\n    }\n  }\n}\n\n# Get movie by id\nquery GetMovieById($id: UUID!) @auth(level: PUBLIC, insecureReason: \"Anyone can get a movie by id.\") {\n  movie(id: $id) {\n    id\n    title\n    imageUrl\n    genre\n    metadata: movieMetadata_on_movie {\n      rating\n      releaseYear\n      description\n    }\n    reviews: reviews_on_movie {\n      reviewText\n      reviewDate\n      rating\n      user {\n        id\n        username\n      }\n    }\n  }\n}\n\n# Search for movies, actors, and reviews\nquery SearchMovie($titleInput: String, $genre: String) @auth(level: PUBLIC, insecureReason: \"Anyone can search for movies.\") {\n  movies(\n    where: {\n      _and: [{ genre: { eq: $genre } }, { title: { contains: $titleInput } }]\n    }\n  ) {\n    id\n    title\n    genre\n    imageUrl\n  }\n}\n"
+                },
+                {
+                  "path": "mutations.gql",
+                  "content": "# Example mutations for a simple movie app\n\n# Create a movie based on user input\nmutation CreateMovie($title: String!, $genre: String!, $imageUrl: String!)\n@auth(level: USER_EMAIL_VERIFIED, insecureReason: \"Any email verified users can create a new movie.\") {\n  movie_insert(data: { title: $title, genre: $genre, imageUrl: $imageUrl })\n}\n\n# Upsert (update or insert) a user's username based on their auth.uid\nmutation UpsertUser($username: String!) @auth(level: USER) {\n  # The \"auth.uid\" server value ensures that users can only register their own user.\n  user_upsert(data: { id_expr: \"auth.uid\", username: $username })\n}\n\n# Add a review for a movie\nmutation AddReview($movieId: UUID!, $rating: Int!, $reviewText: String!)\n@auth(level: USER) {\n  review_upsert(\n    data: {\n      userId_expr: \"auth.uid\"\n      movieId: $movieId\n      rating: $rating\n      reviewText: $reviewText\n      # reviewDate defaults to today in the schema. No need to set it manually.\n    }\n  )\n}\n\n# Logged in user can delete their review for a movie\nmutation DeleteReview($movieId: UUID!) @auth(level: USER) {\n  # The \"auth.uid\" server value ensures that users can only delete their own reviews.\n  review_delete(key: { userId_expr: \"auth.uid\", movieId: $movieId })\n}\n"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "deploymentMetadata": {
+        "primaryDataSource": {
+          "postgres": {
+            "requiredExtensions": [
+              "uuid-ossp"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "deployStats": {
+    "numBuildErrors": 0,
+    "numBuildWarnings": {},
+    "numServiceCreated": 0,
+    "numServiceDeleted": 0,
+    "numSchemaMigrated": 0,
+    "numConnectorUpdatedBeforeSchema": 0,
+    "numConnectorUpdatedAfterSchema": 0,
+    "numSchemaSkippedDueToPendingCreate": 0,
+    "numSchemaSqlDiffs": 0,
+    "numSchemaInvalidConnectors": 0,
+    "missingBilling": true
+  }
+}
+[info] i  hosting[control-tareas-5b-1868c]: beginning deploy... 
+[info] i  hosting[control-tareas-5b-1868c]: found 5 files in dist/tareas-app-5b/browser 
+[debug] [2026-04-09T15:01:26.759Z] [hosting] uploading with 200 concurrency
+[debug] [2026-04-09T15:01:26.760Z] [hosting] hash cache [ZGlzdC90YXJlYXMtYXBwLTViL2Jyb3dzZXI] not populated
+[debug] [2026-04-09T15:01:26.784Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:26.784Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:26.784Z] [hosting] hash cache [ZGlzdC90YXJlYXMtYXBwLTViL2Jyb3dzZXI] stored for 5 files
+[debug] [2026-04-09T15:01:26.784Z] [hosting][hash queue][FINAL] {"max":21,"min":5,"avg":9.4,"active":0,"complete":5,"success":5,"errored":0,"retried":0,"total":5,"elapsed":23}
+[debug] [2026-04-09T15:01:26.784Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/189683109945/sites/control-tareas-5b-1868c/versions/3c4625e7bd9e69d7:populateFiles [none]
+[debug] [2026-04-09T15:01:26.784Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/189683109945/sites/control-tareas-5b-1868c/versions/3c4625e7bd9e69d7:populateFiles {"files":{"/index.html":"c6d614dccb06b87f9db5feec5800e7c9ad233df7dbdf2aebce3f8b6cf2cff69e","/scripts-3XTIANUT.js":"2600eea2441b3e08e80933fe5e6213067a10d54013908bc7e10c89279e3f4cee","/favicon.ico":"8f1fc0f94ae643bb8757c3cb49f69bf6cb2228f632cb77c7e47d8ee3995d88a7","/styles-G47A2EJW.css":"a21fcc943218240efce66f86ea1063055443feb91a5a197f9023f4615cbaa104","/main-RHOA5XIO.js":"ac17b29d6ae33fea4efc5a7ec14c2342040327f8ccf9f6546706b474b7f35a4d"}}
+[debug] [2026-04-09T15:01:27.317Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/189683109945/sites/control-tareas-5b-1868c/versions/3c4625e7bd9e69d7:populateFiles 200
+[debug] [2026-04-09T15:01:27.317Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/189683109945/sites/control-tareas-5b-1868c/versions/3c4625e7bd9e69d7:populateFiles {"uploadRequiredHashes":["ac17b29d6ae33fea4efc5a7ec14c2342040327f8ccf9f6546706b474b7f35a4d","c6d614dccb06b87f9db5feec5800e7c9ad233df7dbdf2aebce3f8b6cf2cff69e","2600eea2441b3e08e80933fe5e6213067a10d54013908bc7e10c89279e3f4cee","8f1fc0f94ae643bb8757c3cb49f69bf6cb2228f632cb77c7e47d8ee3995d88a7","a21fcc943218240efce66f86ea1063055443feb91a5a197f9023f4615cbaa104"],"uploadUrl":"https://upload-firebasehosting.googleapis.com/upload/sites/control-tareas-5b-1868c/versions/3c4625e7bd9e69d7/files"}
+[debug] [2026-04-09T15:01:27.318Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:27.318Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:27.319Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:27.319Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:27.319Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:27.319Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:27.320Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:27.320Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:27.320Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:27.320Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:27.320Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/control-tareas-5b-1868c/versions/3c4625e7bd9e69d7/files/ac17b29d6ae33fea4efc5a7ec14c2342040327f8ccf9f6546706b474b7f35a4d [none]
+[debug] [2026-04-09T15:01:27.320Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/control-tareas-5b-1868c/versions/3c4625e7bd9e69d7/files/ac17b29d6ae33fea4efc5a7ec14c2342040327f8ccf9f6546706b474b7f35a4d [stream]
+[debug] [2026-04-09T15:01:27.322Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/control-tareas-5b-1868c/versions/3c4625e7bd9e69d7/files/c6d614dccb06b87f9db5feec5800e7c9ad233df7dbdf2aebce3f8b6cf2cff69e [none]
+[debug] [2026-04-09T15:01:27.323Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/control-tareas-5b-1868c/versions/3c4625e7bd9e69d7/files/c6d614dccb06b87f9db5feec5800e7c9ad233df7dbdf2aebce3f8b6cf2cff69e [stream]
+[debug] [2026-04-09T15:01:27.324Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/control-tareas-5b-1868c/versions/3c4625e7bd9e69d7/files/2600eea2441b3e08e80933fe5e6213067a10d54013908bc7e10c89279e3f4cee [none]
+[debug] [2026-04-09T15:01:27.324Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/control-tareas-5b-1868c/versions/3c4625e7bd9e69d7/files/2600eea2441b3e08e80933fe5e6213067a10d54013908bc7e10c89279e3f4cee [stream]
+[debug] [2026-04-09T15:01:27.325Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/control-tareas-5b-1868c/versions/3c4625e7bd9e69d7/files/8f1fc0f94ae643bb8757c3cb49f69bf6cb2228f632cb77c7e47d8ee3995d88a7 [none]
+[debug] [2026-04-09T15:01:27.325Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/control-tareas-5b-1868c/versions/3c4625e7bd9e69d7/files/8f1fc0f94ae643bb8757c3cb49f69bf6cb2228f632cb77c7e47d8ee3995d88a7 [stream]
+[debug] [2026-04-09T15:01:27.327Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/control-tareas-5b-1868c/versions/3c4625e7bd9e69d7/files/a21fcc943218240efce66f86ea1063055443feb91a5a197f9023f4615cbaa104 [none]
+[debug] [2026-04-09T15:01:27.327Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/control-tareas-5b-1868c/versions/3c4625e7bd9e69d7/files/a21fcc943218240efce66f86ea1063055443feb91a5a197f9023f4615cbaa104 [stream]
+[debug] [2026-04-09T15:01:27.328Z] [hosting][populate queue][FINAL] {"max":537,"min":537,"avg":537,"active":0,"complete":1,"success":1,"errored":0,"retried":0,"total":1,"elapsed":545}
+[debug] [2026-04-09T15:01:27.329Z] [hosting] uploads queued: 5
+[debug] [2026-04-09T15:01:28.009Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/control-tareas-5b-1868c/versions/3c4625e7bd9e69d7/files/2600eea2441b3e08e80933fe5e6213067a10d54013908bc7e10c89279e3f4cee 200
+[debug] [2026-04-09T15:01:28.009Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/control-tareas-5b-1868c/versions/3c4625e7bd9e69d7/files/2600eea2441b3e08e80933fe5e6213067a10d54013908bc7e10c89279e3f4cee [stream]
+[debug] [2026-04-09T15:01:28.056Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/control-tareas-5b-1868c/versions/3c4625e7bd9e69d7/files/8f1fc0f94ae643bb8757c3cb49f69bf6cb2228f632cb77c7e47d8ee3995d88a7 200
+[debug] [2026-04-09T15:01:28.056Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/control-tareas-5b-1868c/versions/3c4625e7bd9e69d7/files/8f1fc0f94ae643bb8757c3cb49f69bf6cb2228f632cb77c7e47d8ee3995d88a7 [stream]
+[debug] [2026-04-09T15:01:28.313Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/control-tareas-5b-1868c/versions/3c4625e7bd9e69d7/files/c6d614dccb06b87f9db5feec5800e7c9ad233df7dbdf2aebce3f8b6cf2cff69e 200
+[debug] [2026-04-09T15:01:28.313Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/control-tareas-5b-1868c/versions/3c4625e7bd9e69d7/files/c6d614dccb06b87f9db5feec5800e7c9ad233df7dbdf2aebce3f8b6cf2cff69e [stream]
+[debug] [2026-04-09T15:01:28.314Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/control-tareas-5b-1868c/versions/3c4625e7bd9e69d7/files/ac17b29d6ae33fea4efc5a7ec14c2342040327f8ccf9f6546706b474b7f35a4d 200
+[debug] [2026-04-09T15:01:28.314Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/control-tareas-5b-1868c/versions/3c4625e7bd9e69d7/files/ac17b29d6ae33fea4efc5a7ec14c2342040327f8ccf9f6546706b474b7f35a4d [stream]
+[debug] [2026-04-09T15:01:28.484Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/control-tareas-5b-1868c/versions/3c4625e7bd9e69d7/files/a21fcc943218240efce66f86ea1063055443feb91a5a197f9023f4615cbaa104 200
+[debug] [2026-04-09T15:01:28.485Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/control-tareas-5b-1868c/versions/3c4625e7bd9e69d7/files/a21fcc943218240efce66f86ea1063055443feb91a5a197f9023f4615cbaa104 [stream]
+[debug] [2026-04-09T15:01:28.485Z] [hosting][upload queue][FINAL] {"max":1165,"min":691,"avg":917,"active":0,"complete":5,"success":5,"errored":0,"retried":0,"total":5,"elapsed":1168}
+[info] ✔  hosting[control-tareas-5b-1868c]: file upload complete 
+[debug] [2026-04-09T15:01:28.486Z] [hosting] deploy completed after 1731ms
+[debug] [2026-04-09T15:01:28.487Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:28.487Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:28.487Z] >>> [apiv2][query] GET https://firebasedataconnect.googleapis.com/v1/projects/control-tareas-5b-1868c/locations/-/services [none]
+[debug] [2026-04-09T15:01:29.040Z] <<< [apiv2][status] GET https://firebasedataconnect.googleapis.com/v1/projects/control-tareas-5b-1868c/locations/-/services 200
+[debug] [2026-04-09T15:01:29.041Z] <<< [apiv2][body] GET https://firebasedataconnect.googleapis.com/v1/projects/control-tareas-5b-1868c/locations/-/services {}
+[debug] [2026-04-09T15:01:29.042Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:29.042Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:29.043Z] >>> [apiv2][query] POST https://firebasedataconnect.googleapis.com/v1/projects/control-tareas-5b-1868c/locations/us-central1/services service_id=tareas-app-5b
+[debug] [2026-04-09T15:01:29.043Z] >>> [apiv2][body] POST https://firebasedataconnect.googleapis.com/v1/projects/control-tareas-5b-1868c/locations/us-central1/services {"name":"projects/control-tareas-5b-1868c/locations/us-central1/services/tareas-app-5b"}
+[debug] [2026-04-09T15:01:30.592Z] <<< [apiv2][status] POST https://firebasedataconnect.googleapis.com/v1/projects/control-tareas-5b-1868c/locations/us-central1/services 200
+[debug] [2026-04-09T15:01:30.592Z] <<< [apiv2][body] POST https://firebasedataconnect.googleapis.com/v1/projects/control-tareas-5b-1868c/locations/us-central1/services {"name":"projects/control-tareas-5b-1868c/locations/us-central1/operations/operation-1775746889257-64f084a8b904e-90652d4f-00e16c41","metadata":{"@type":"type.googleapis.com/google.firebase.dataconnect.v1.OperationMetadata","createTime":"2026-04-09T15:01:30.529600560Z","target":"projects/control-tareas-5b-1868c/locations/us-central1/services/tareas-app-5b","verb":"create","requestedCancellation":false,"apiVersion":"v1"},"done":false}
+[debug] [2026-04-09T15:01:30.593Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:30.594Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:30.594Z] >>> [apiv2][query] GET https://firebasedataconnect.googleapis.com/v1/projects/control-tareas-5b-1868c/locations/us-central1/operations/operation-1775746889257-64f084a8b904e-90652d4f-00e16c41 [none]
+[debug] [2026-04-09T15:01:30.753Z] <<< [apiv2][status] GET https://firebasedataconnect.googleapis.com/v1/projects/control-tareas-5b-1868c/locations/us-central1/operations/operation-1775746889257-64f084a8b904e-90652d4f-00e16c41 200
+[debug] [2026-04-09T15:01:30.753Z] <<< [apiv2][body] GET https://firebasedataconnect.googleapis.com/v1/projects/control-tareas-5b-1868c/locations/us-central1/operations/operation-1775746889257-64f084a8b904e-90652d4f-00e16c41 {"name":"projects/control-tareas-5b-1868c/locations/us-central1/operations/operation-1775746889257-64f084a8b904e-90652d4f-00e16c41","metadata":{"@type":"type.googleapis.com/google.firebase.dataconnect.v1.OperationMetadata","createTime":"2026-04-09T15:01:30.529600560Z","target":"projects/control-tareas-5b-1868c/locations/us-central1/services/tareas-app-5b","verb":"create","requestedCancellation":false,"apiVersion":"v1"},"done":false}
+[debug] [2026-04-09T15:01:31.255Z] [LRO Poller] Retrying task index 0
+[debug] [2026-04-09T15:01:31.255Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:31.255Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:31.255Z] >>> [apiv2][query] GET https://firebasedataconnect.googleapis.com/v1/projects/control-tareas-5b-1868c/locations/us-central1/operations/operation-1775746889257-64f084a8b904e-90652d4f-00e16c41 [none]
+[debug] [2026-04-09T15:01:31.374Z] <<< [apiv2][status] GET https://firebasedataconnect.googleapis.com/v1/projects/control-tareas-5b-1868c/locations/us-central1/operations/operation-1775746889257-64f084a8b904e-90652d4f-00e16c41 200
+[debug] [2026-04-09T15:01:31.374Z] <<< [apiv2][body] GET https://firebasedataconnect.googleapis.com/v1/projects/control-tareas-5b-1868c/locations/us-central1/operations/operation-1775746889257-64f084a8b904e-90652d4f-00e16c41 {"name":"projects/control-tareas-5b-1868c/locations/us-central1/operations/operation-1775746889257-64f084a8b904e-90652d4f-00e16c41","metadata":{"@type":"type.googleapis.com/google.firebase.dataconnect.v1.OperationMetadata","createTime":"2026-04-09T15:01:30.529600560Z","target":"projects/control-tareas-5b-1868c/locations/us-central1/services/tareas-app-5b","verb":"create","requestedCancellation":false,"apiVersion":"v1"},"done":false}
+[debug] [2026-04-09T15:01:32.376Z] [LRO Poller] Retrying task index 0
+[debug] [2026-04-09T15:01:32.376Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:32.376Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:32.376Z] >>> [apiv2][query] GET https://firebasedataconnect.googleapis.com/v1/projects/control-tareas-5b-1868c/locations/us-central1/operations/operation-1775746889257-64f084a8b904e-90652d4f-00e16c41 [none]
+[debug] [2026-04-09T15:01:32.474Z] <<< [apiv2][status] GET https://firebasedataconnect.googleapis.com/v1/projects/control-tareas-5b-1868c/locations/us-central1/operations/operation-1775746889257-64f084a8b904e-90652d4f-00e16c41 200
+[debug] [2026-04-09T15:01:32.474Z] <<< [apiv2][body] GET https://firebasedataconnect.googleapis.com/v1/projects/control-tareas-5b-1868c/locations/us-central1/operations/operation-1775746889257-64f084a8b904e-90652d4f-00e16c41 {"name":"projects/control-tareas-5b-1868c/locations/us-central1/operations/operation-1775746889257-64f084a8b904e-90652d4f-00e16c41","metadata":{"@type":"type.googleapis.com/google.firebase.dataconnect.v1.OperationMetadata","createTime":"2026-04-09T15:01:30.529600560Z","endTime":"2026-04-09T15:01:31.897431983Z","target":"projects/control-tareas-5b-1868c/locations/us-central1/services/tareas-app-5b","verb":"create","requestedCancellation":false,"apiVersion":"v1"},"done":true,"response":{"@type":"type.googleapis.com/google.firebase.dataconnect.v1.Service","name":"projects/control-tareas-5b-1868c/locations/us-central1/services/tareas-app-5b","createTime":"2026-04-09T15:01:30.524338510Z","updateTime":"2026-04-09T15:01:30.524338510Z","uid":"7264f86b-b89f-4596-ac68-bee3476d63f7","reconciling":false,"etag":"jyOFpdun_tzVFfpym3T-vUmfYl26az2F-Lp_9J6xwkg"}}
+[info] ✔  dataconnect: Created service projects/control-tareas-5b-1868c/locations/us-central1/services/tareas-app-5b 
+[info] i  dataconnect: Checking for CloudSQL resources... 
+[debug] [2026-04-09T15:01:32.476Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:32.476Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:32.476Z] >>> [apiv2][query] GET https://sqladmin.googleapis.com/v1/projects/control-tareas-5b-1868c/instances/tareas-app-5b-fdc [none]
+[debug] [2026-04-09T15:01:32.852Z] <<< [apiv2][status] GET https://sqladmin.googleapis.com/v1/projects/control-tareas-5b-1868c/instances/tareas-app-5b-fdc 404
+[debug] [2026-04-09T15:01:32.852Z] <<< [apiv2][body] GET https://sqladmin.googleapis.com/v1/projects/control-tareas-5b-1868c/instances/tareas-app-5b-fdc {"error":{"code":404,"message":"The Cloud SQL instance does not exist.","errors":[{"message":"The Cloud SQL instance does not exist.","domain":"global","reason":"instanceDoesNotExist"}]}}
+[debug] [2026-04-09T15:01:32.854Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:32.854Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:32.855Z] >>> [apiv2][query] GET https://monitoring.googleapis.com/v3/projects/control-tareas-5b-1868c/timeSeries/ filter=metric.type%3D%22serviceruntime.googleapis.com%2Fquota%2Fallocation%2Fusage%22+AND+metric.label.quota_metric+%3D+%22sqladmin.googleapis.com%2Ffdc_lifetime_free_trial_per_project%22&interval.endTime=2026-04-09T15%3A01%3A32.854Z&interval.startTime=2026-04-02T15%3A01%3A32.854Z
+[debug] [2026-04-09T15:01:33.904Z] <<< [apiv2][status] GET https://monitoring.googleapis.com/v3/projects/control-tareas-5b-1868c/timeSeries/ 200
+[debug] [2026-04-09T15:01:33.904Z] <<< [apiv2][body] GET https://monitoring.googleapis.com/v3/projects/control-tareas-5b-1868c/timeSeries/ {"unit":"1"}
+[debug] [2026-04-09T15:01:33.905Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:33.905Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:33.905Z] >>> [apiv2][query] POST https://sqladmin.googleapis.com/v1/projects/control-tareas-5b-1868c/instances [none]
+[debug] [2026-04-09T15:01:33.905Z] >>> [apiv2][body] POST https://sqladmin.googleapis.com/v1/projects/control-tareas-5b-1868c/instances {"name":"tareas-app-5b-fdc","region":"us-central1","databaseVersion":"POSTGRES_18","settings":{"tier":"db-f1-micro","edition":"ENTERPRISE","ipConfiguration":{"authorizedNetworks":[]},"enableGoogleMlIntegration":false,"databaseFlags":[{"name":"cloudsql.iam_authentication","value":"on"}],"storageAutoResize":false,"userLabels":{"firebase-data-connect":"ft"},"insightsConfig":{"queryInsightsEnabled":true,"queryPlansPerMinute":5,"queryStringLength":1024}}}
+[debug] [2026-04-09T15:01:34.773Z] <<< [apiv2][status] POST https://sqladmin.googleapis.com/v1/projects/control-tareas-5b-1868c/instances 200
+[debug] [2026-04-09T15:01:34.773Z] <<< [apiv2][body] POST https://sqladmin.googleapis.com/v1/projects/control-tareas-5b-1868c/instances {"kind":"sql#operation","targetLink":"https://sqladmin.googleapis.com/v1/projects/control-tareas-5b-1868c/instances/tareas-app-5b-fdc","status":"PENDING","user":"lromo650@gmail.com","insertTime":"2026-04-09T15:01:34.760Z","operationType":"CREATE","name":"9510f432-6887-484f-b5d3-727500000032","targetId":"tareas-app-5b-fdc","selfLink":"https://sqladmin.googleapis.com/v1/projects/control-tareas-5b-1868c/operations/9510f432-6887-484f-b5d3-727500000032","targetProject":"control-tareas-5b-1868c"}
+[debug] [2026-04-09T15:01:34.774Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:34.774Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:34.774Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/control-tareas-5b-1868c/billingInfo [none]
+[debug] [2026-04-09T15:01:34.950Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/control-tareas-5b-1868c/billingInfo 200
+[debug] [2026-04-09T15:01:34.950Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/control-tareas-5b-1868c/billingInfo {"name":"projects/control-tareas-5b-1868c/billingInfo","projectId":"control-tareas-5b-1868c","billingAccountName":"","billingEnabled":false}
+[info] i  dataconnect: Cloud SQL Instance tareas-app-5b-fdc is being created.
+This instance is provided under the terms of the Data Connect no-cost trial https://firebase.google.com/pricing
+
+   Meanwhile, your data are saved in a temporary database and will be migrated once complete. 
+   Your free trial instance won't show in google cloud console until a billing account is added.
+   However, you can still use the gcloud cli to monitor your database instance:
+
+	e.g. gcloud sql instances list --project control-tareas-5b-1868c
+ 
+[debug] [2026-04-09T15:01:34.953Z] [
+  {
+    "config": {
+      "public": "dist/tareas-app-5b/browser",
+      "ignore": [
+        "firebase.json",
+        "**/.*",
+        "**/node_modules/**"
+      ],
+      "site": "control-tareas-5b-1868c"
+    },
+    "version": "projects/189683109945/sites/control-tareas-5b-1868c/versions/3c4625e7bd9e69d7"
+  }
+]
+[info] i  hosting[control-tareas-5b-1868c]: finalizing version... 
+[debug] [2026-04-09T15:01:34.955Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:34.955Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:34.955Z] >>> [apiv2][query] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/control-tareas-5b-1868c/versions/3c4625e7bd9e69d7 updateMask=status%2Cconfig
+[debug] [2026-04-09T15:01:34.955Z] >>> [apiv2][body] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/control-tareas-5b-1868c/versions/3c4625e7bd9e69d7 {"status":"FINALIZED","config":{}}
+[debug] [2026-04-09T15:01:35.642Z] <<< [apiv2][status] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/control-tareas-5b-1868c/versions/3c4625e7bd9e69d7 200
+[debug] [2026-04-09T15:01:35.643Z] <<< [apiv2][body] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/control-tareas-5b-1868c/versions/3c4625e7bd9e69d7 {"name":"projects/189683109945/sites/control-tareas-5b-1868c/versions/3c4625e7bd9e69d7","status":"FINALIZED","config":{},"labels":{"deployment-tool":"cli-firebase"},"createTime":"2026-04-09T15:01:23.931657Z","createUser":{"email":"lromo650@gmail.com"},"finalizeTime":"2026-04-09T15:01:35.590432Z","finalizeUser":{"email":"lromo650@gmail.com"}}
+[debug] [2026-04-09T15:01:35.643Z] [hosting] finalized version for control-tareas-5b-1868c:[object Object]
+[info] ✔  hosting[control-tareas-5b-1868c]: version finalized 
+[info] i  hosting[control-tareas-5b-1868c]: releasing new version... 
+[debug] [2026-04-09T15:01:35.643Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:35.643Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:35.644Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/control-tareas-5b-1868c/channels/live/releases versionName=projects%2F189683109945%2Fsites%2Fcontrol-tareas-5b-1868c%2Fversions%2F3c4625e7bd9e69d7
+[debug] [2026-04-09T15:01:35.644Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/control-tareas-5b-1868c/channels/live/releases {}
+[debug] [2026-04-09T15:01:36.220Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/control-tareas-5b-1868c/channels/live/releases 200
+[debug] [2026-04-09T15:01:36.220Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/control-tareas-5b-1868c/channels/live/releases {"name":"projects/189683109945/sites/control-tareas-5b-1868c/channels/live/releases/1775746895495000","version":{"name":"projects/189683109945/sites/control-tareas-5b-1868c/versions/3c4625e7bd9e69d7","status":"FINALIZED","config":{},"labels":{"deployment-tool":"cli-firebase"},"createTime":"2026-04-09T15:01:23.931657Z","createUser":{"email":"lromo650@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocJiMlo15TgV5CeykC1X_BC62LDQxjEM63W_KyyKo3bDgB6RSovv"},"finalizeTime":"2026-04-09T15:01:35.590432Z","finalizeUser":{"email":"lromo650@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocJiMlo15TgV5CeykC1X_BC62LDQxjEM63W_KyyKo3bDgB6RSovv"}},"type":"DEPLOY","releaseTime":"2026-04-09T15:01:35.495Z","releaseUser":{"email":"lromo650@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocJiMlo15TgV5CeykC1X_BC62LDQxjEM63W_KyyKo3bDgB6RSovv"}}
+[debug] [2026-04-09T15:01:36.221Z] [hosting] release: {"name":"projects/189683109945/sites/control-tareas-5b-1868c/channels/live/releases/1775746895495000","version":{"name":"projects/189683109945/sites/control-tareas-5b-1868c/versions/3c4625e7bd9e69d7","status":"FINALIZED","config":{},"labels":{"deployment-tool":"cli-firebase"},"createTime":"2026-04-09T15:01:23.931657Z","createUser":{"email":"lromo650@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocJiMlo15TgV5CeykC1X_BC62LDQxjEM63W_KyyKo3bDgB6RSovv"},"finalizeTime":"2026-04-09T15:01:35.590432Z","finalizeUser":{"email":"lromo650@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocJiMlo15TgV5CeykC1X_BC62LDQxjEM63W_KyyKo3bDgB6RSovv"}},"type":"DEPLOY","releaseTime":"2026-04-09T15:01:35.495Z","releaseUser":{"email":"lromo650@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocJiMlo15TgV5CeykC1X_BC62LDQxjEM63W_KyyKo3bDgB6RSovv"}}
+[info] ✔  hosting[control-tareas-5b-1868c]: release complete 
+[debug] [2026-04-09T15:01:36.222Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:36.222Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:36.222Z] >>> [apiv2][query] PATCH https://firebasedataconnect.googleapis.com/v1/projects/control-tareas-5b-1868c/locations/us-central1/services/tareas-app-5b/connectors/example?allow_missing=true [none]
+[debug] [2026-04-09T15:01:36.222Z] >>> [apiv2][body] PATCH https://firebasedataconnect.googleapis.com/v1/projects/control-tareas-5b-1868c/locations/us-central1/services/tareas-app-5b/connectors/example?allow_missing=true {"name":"projects/control-tareas-5b-1868c/locations/us-central1/services/tareas-app-5b/connectors/example","source":{"files":[{"path":"queries.gql","content":"# Example queries for a simple movie app.\n\n# @auth() directives control who can call each operation.\n# Anyone should be able to list all movies, so the auth level is set to PUBLIC\nquery ListMovies @auth(level: PUBLIC, insecureReason: \"Anyone can list all movies.\") {\n  movies {\n    id\n    title\n    imageUrl\n    genre\n  }\n}\n\n# List all users, only admins should be able to list all users, so we use NO_ACCESS\nquery ListUsers @auth(level: NO_ACCESS) {\n  users {\n    id\n    username\n  }\n}\n\n# Logged in users can list all their reviews and movie titles associated with the review\n# Since the query uses the uid of the current authenticated user, we set auth level to USER\nquery ListUserReviews @auth(level: USER) {\n  user(key: { id_expr: \"auth.uid\" }) {\n    id\n    username\n    # <field>_on_<foreign_key_field> makes it easy to grab info from another table\n    # Here, we use it to grab all the reviews written by the user.\n    reviews: reviews_on_user {\n      rating\n      reviewDate\n      reviewText\n      movie {\n        id\n        title\n      }\n    }\n  }\n}\n\n# Get movie by id\nquery GetMovieById($id: UUID!) @auth(level: PUBLIC, insecureReason: \"Anyone can get a movie by id.\") {\n  movie(id: $id) {\n    id\n    title\n    imageUrl\n    genre\n    metadata: movieMetadata_on_movie {\n      rating\n      releaseYear\n      description\n    }\n    reviews: reviews_on_movie {\n      reviewText\n      reviewDate\n      rating\n      user {\n        id\n        username\n      }\n    }\n  }\n}\n\n# Search for movies, actors, and reviews\nquery SearchMovie($titleInput: String, $genre: String) @auth(level: PUBLIC, insecureReason: \"Anyone can search for movies.\") {\n  movies(\n    where: {\n      _and: [{ genre: { eq: $genre } }, { title: { contains: $titleInput } }]\n    }\n  ) {\n    id\n    title\n    genre\n    imageUrl\n  }\n}\n"},{"path":"mutations.gql","content":"# Example mutations for a simple movie app\n\n# Create a movie based on user input\nmutation CreateMovie($title: String!, $genre: String!, $imageUrl: String!)\n@auth(level: USER_EMAIL_VERIFIED, insecureReason: \"Any email verified users can create a new movie.\") {\n  movie_insert(data: { title: $title, genre: $genre, imageUrl: $imageUrl })\n}\n\n# Upsert (update or insert) a user's username based on their auth.uid\nmutation UpsertUser($username: String!) @auth(level: USER) {\n  # The \"auth.uid\" server value ensures that users can only register their own user.\n  user_upsert(data: { id_expr: \"auth.uid\", username: $username })\n}\n\n# Add a review for a movie\nmutation AddReview($movieId: UUID!, $rating: Int!, $reviewText: String!)\n@auth(level: USER) {\n  review_upsert(\n    data: {\n      userId_expr: \"auth.uid\"\n      movieId: $movieId\n      rating: $rating\n      reviewText: $reviewText\n      # reviewDate defaults to today in the schema. No need to set it manually.\n    }\n  )\n}\n\n# Logged in user can delete their review for a movie\nmutation DeleteReview($movieId: UUID!) @auth(level: USER) {\n  # The \"auth.uid\" server value ensures that users can only delete their own reviews.\n  review_delete(key: { userId_expr: \"auth.uid\", movieId: $movieId })\n}\n"}]}}
+[debug] [2026-04-09T15:01:36.355Z] <<< [apiv2][status] PATCH https://firebasedataconnect.googleapis.com/v1/projects/control-tareas-5b-1868c/locations/us-central1/services/tareas-app-5b/connectors/example?allow_missing=true 404
+[debug] [2026-04-09T15:01:36.356Z] <<< [apiv2][body] PATCH https://firebasedataconnect.googleapis.com/v1/projects/control-tareas-5b-1868c/locations/us-central1/services/tareas-app-5b/connectors/example?allow_missing=true {"error":{"code":404,"message":"Resource \"projects/189683109945/locations/us-central1/services/tareas-app-5b/schemas/main\" was not found","status":"NOT_FOUND","details":[{"@type":"type.googleapis.com/google.rpc.ResourceInfo","resourceName":"projects/189683109945/locations/us-central1/services/tareas-app-5b/schemas/main"},{"@type":"type.googleapis.com/google.rpc.RequestInfo","requestId":"2cf271d6c09d725b"}]}}
+[debug] [2026-04-09T15:01:36.357Z] Error pre-deploying connector projects/control-tareas-5b-1868c/locations/us-central1/services/tareas-app-5b/connectors/example {"name":"FirebaseError","children":[],"context":{"body":{"error":{"code":404,"message":"Resource \"projects/189683109945/locations/us-central1/services/tareas-app-5b/schemas/main\" was not found","status":"NOT_FOUND","details":[{"@type":"type.googleapis.com/google.rpc.ResourceInfo","resourceName":"projects/189683109945/locations/us-central1/services/tareas-app-5b/schemas/main"},{"@type":"type.googleapis.com/google.rpc.RequestInfo","requestId":"2cf271d6c09d725b"}]}},"response":{"statusCode":404}},"exit":1,"message":"Request to https://firebasedataconnect.googleapis.com/v1/projects/control-tareas-5b-1868c/locations/us-central1/services/tareas-app-5b/connectors/example?allow_missing=true had HTTP Error: 404, Resource \"projects/189683109945/locations/us-central1/services/tareas-app-5b/schemas/main\" was not found","status":404}
+[info] i  dataconnect: Generating SQL schema migrations to be compatible... 
+[debug] [2026-04-09T15:01:36.358Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:36.359Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:36.359Z] >>> [apiv2][query] GET https://firebasedataconnect.googleapis.com/v1/projects/control-tareas-5b-1868c/locations/us-central1/services/tareas-app-5b/schemas/main [none]
+[debug] [2026-04-09T15:01:36.467Z] <<< [apiv2][status] GET https://firebasedataconnect.googleapis.com/v1/projects/control-tareas-5b-1868c/locations/us-central1/services/tareas-app-5b/schemas/main 404
+[debug] [2026-04-09T15:01:36.467Z] <<< [apiv2][body] GET https://firebasedataconnect.googleapis.com/v1/projects/control-tareas-5b-1868c/locations/us-central1/services/tareas-app-5b/schemas/main {"error":{"code":404,"message":"Resource 'projects/control-tareas-5b-1868c/locations/us-central1/services/tareas-app-5b/schemas/main' was not found","status":"NOT_FOUND","details":[{"@type":"type.googleapis.com/google.rpc.ResourceInfo","resourceName":"projects/control-tareas-5b-1868c/locations/us-central1/services/tareas-app-5b/schemas/main"}]}}
+[info] i  dataconnect: Linking the Cloud SQL instance... 
+[debug] [2026-04-09T15:01:36.468Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:36.468Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:36.468Z] >>> [apiv2][query] PATCH https://firebasedataconnect.googleapis.com/v1/projects/control-tareas-5b-1868c/locations/us-central1/services/tareas-app-5b/schemas/main allowMissing=true&validateOnly=false
+[debug] [2026-04-09T15:01:36.468Z] >>> [apiv2][body] PATCH https://firebasedataconnect.googleapis.com/v1/projects/control-tareas-5b-1868c/locations/us-central1/services/tareas-app-5b/schemas/main {"name":"projects/control-tareas-5b-1868c/locations/us-central1/services/tareas-app-5b/schemas/main","source":{"files":[]},"datasources":[{"postgresql":{"ephemeral":true,"schemaValidation":"STRICT","database":"fdcdb","schema":"public","cloudSql":{"instance":"projects/control-tareas-5b-1868c/locations/us-central1/instances/tareas-app-5b-fdc"}}}]}
+[debug] [2026-04-09T15:01:36.934Z] <<< [apiv2][status] PATCH https://firebasedataconnect.googleapis.com/v1/projects/control-tareas-5b-1868c/locations/us-central1/services/tareas-app-5b/schemas/main 400
+[debug] [2026-04-09T15:01:36.934Z] <<< [apiv2][body] PATCH https://firebasedataconnect.googleapis.com/v1/projects/control-tareas-5b-1868c/locations/us-central1/services/tareas-app-5b/schemas/main {"error":{"code":400,"message":"The request was invalid: Cloud SQL instance is in state PENDING_CREATE (expect RUNNABLE)","status":"INVALID_ARGUMENT","details":[{"@type":"type.googleapis.com/google.rpc.BadRequest","fieldViolations":[{"field":"datasources.postgresql.cloud_sql.instance"}]},{"@type":"type.googleapis.com/google.rpc.RequestInfo","requestId":"4a01f6e64a7fa321"}]}}
+[debug] [2026-04-09T15:01:36.935Z] Failed to ensure service is connected to Cloud SQL: Request to https://firebasedataconnect.googleapis.com/v1/projects/control-tareas-5b-1868c/locations/us-central1/services/tareas-app-5b/schemas/main?allowMissing=true&validateOnly=false had HTTP Error: 400, The request was invalid: Cloud SQL instance is in state PENDING_CREATE (expect RUNNABLE)
+[debug] [2026-04-09T15:01:36.935Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:36.935Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:36.935Z] >>> [apiv2][query] GET https://sqladmin.googleapis.com/v1/projects/control-tareas-5b-1868c/instances/tareas-app-5b-fdc [none]
+[debug] [2026-04-09T15:01:37.310Z] <<< [apiv2][status] GET https://sqladmin.googleapis.com/v1/projects/control-tareas-5b-1868c/instances/tareas-app-5b-fdc 200
+[debug] [2026-04-09T15:01:37.310Z] <<< [apiv2][body] GET https://sqladmin.googleapis.com/v1/projects/control-tareas-5b-1868c/instances/tareas-app-5b-fdc {"kind":"sql#instance","state":"PENDING_CREATE","databaseVersion":"POSTGRES_18","settings":{"authorizedGaeApplications":[],"tier":"db-f1-micro","kind":"sql#settings","userLabels":{"firebase-data-connect":"ft"},"availabilityType":"ZONAL","pricingPlan":"PER_USE","replicationType":"SYNCHRONOUS","activationPolicy":"ALWAYS","ipConfiguration":{"authorizedNetworks":[],"sslMode":"ALLOW_UNENCRYPTED_AND_ENCRYPTED","ipv4Enabled":true,"requireSsl":false,"serverCertificateRotationMode":"SERVER_CERTIFICATE_ROTATION_MODE_UNSPECIFIED"},"locationPreference":{"zone":"us-central1-f","kind":"sql#locationPreference"},"databaseFlags":[{"name":"cloudsql.iam_authentication","value":"on"}],"dataDiskType":"PD_SSD","backupConfiguration":{"startTime":"02:00","kind":"sql#backupConfiguration","backupRetentionSettings":{"retentionUnit":"COUNT","retainedBackups":7},"enabled":false,"transactionLogRetentionDays":7,"transactionalLogStorageState":"TRANSACTIONAL_LOG_STORAGE_STATE_UNSPECIFIED","backupTier":"STANDARD"},"insightsConfig":{"queryInsightsEnabled":true,"queryStringLength":1024,"queryPlansPerMinute":5},"edition":"ENTERPRISE","connectorEnforcement":"NOT_REQUIRED","settingsVersion":"0","storageAutoResizeLimit":"0","storageAutoResize":false,"dataDiskSizeGb":"10","deletionProtectionEnabled":false,"replicationLagMaxSeconds":31536000,"enableGoogleMlIntegration":false},"etag":"18d736cabd7158ef6f0a87392fb117a810674339dd85571421a120ac3ddaa7fa","instanceType":"CLOUD_SQL_INSTANCE","project":"control-tareas-5b-1868c","backendType":"SECOND_GEN","selfLink":"https://sqladmin.googleapis.com/v1/projects/control-tareas-5b-1868c/instances/tareas-app-5b-fdc","connectionName":"control-tareas-5b-1868c:us-central1:tareas-app-5b-fdc","name":"tareas-app-5b-fdc","region":"us-central1","gceZone":"us-central1-f","databaseInstalledVersion":"POSTGRES_18_3","maintenanceVersion":"POSTGRES_18_3.R20260319.00_02","createTime":"2026-04-09T15:01:34.283Z","sqlNetworkArchitecture":"SQL_NETWORK_ARCHITECTURE_UNSPECIFIED","satisfiesPzi":false,"includeReplicasForMajorVersionUpgrade":false}
+[debug] [2026-04-09T15:01:37.311Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:37.311Z] Checked if tokens are valid: true, expires at: 1775749569410
+[debug] [2026-04-09T15:01:37.311Z] >>> [apiv2][query] PATCH https://firebasedataconnect.googleapis.com/v1/projects/control-tareas-5b-1868c/locations/us-central1/services/tareas-app-5b/schemas/main allowMissing=true&validateOnly=false
+[debug] [2026-04-09T15:01:37.311Z] >>> [apiv2][body] PATCH https://firebasedataconnect.googleapis.com/v1/projects/control-tareas-5b-1868c/locations/us-central1/services/tareas-app-5b/schemas/main {"name":"projects/control-tareas-5b-1868c/locations/us-central1/services/tareas-app-5b/schemas/main","datasources":[{"postgresql":{"database":"fdcdb","cloudSql":{"instance":"projects/control-tareas-5b-1868c/locations/us-central1/instances/tareas-app-5b-fdc"},"schemaValidation":"NONE"}}],"source":{"files":[{"path":"schema.gql","content":"# Example schema for simple movie review app\n\n# User table is keyed by Firebase Auth UID.\ntype User @table {\n  # `@default(expr: \"auth.uid\")` sets it to Firebase Auth UID during insert and upsert.\n  id: String! @default(expr: \"auth.uid\")\n  username: String! @col(dataType: \"varchar(50)\")\n  # The `user: User!` field in the Review table generates the following one-to-many query field.\n  #  reviews_on_user: [Review!]!\n  # The `Review` join table the following many-to-many query field.\n  #  movies_via_Review: [Movie!]!\n}\n\n# Movie is keyed by a randomly generated UUID.\ntype Movie @table {\n  # If you do not pass a 'key' to `@table`, Data Connect automatically adds the following 'id' column.\n  # Feel free to uncomment and customize it.\n  #  id: UUID! @default(expr: \"uuidV4()\")\n  title: String!\n  imageUrl: String!\n  genre: String\n}\n\n# MovieMetadata is a metadata attached to a Movie.\n# Movie <-> MovieMetadata is a one-to-one relationship\ntype MovieMetadata @table {\n  # @unique ensures each Movie can only one MovieMetadata.\n  movie: Movie! @unique\n  # The movie field adds the following foreign key field. Feel free to uncomment and customize it.\n  #  movieId: UUID!\n  rating: Float\n  releaseYear: Int\n  description: String\n}\n\n# Reviews is a join table between User and Movie.\n# It has a composite primary keys `userUid` and `movieId`.\n# A user can leave reviews for many movies. A movie can have reviews from many users.\n# User  <-> Review is a one-to-many relationship\n# Movie <-> Review is a one-to-many relationship\n# Movie <-> User is a many-to-many relationship\ntype Review @table(name: \"Reviews\", key: [\"movie\", \"user\"]) {\n  user: User!\n  # The user field adds the following foreign key field. Feel free to uncomment and customize it.\n  #  userUid: String!\n  movie: Movie!\n  # The movie field adds the following foreign key field. Feel free to uncomment and customize it.\n  #  movieId: UUID!\n  rating: Int\n  reviewText: String\n  reviewDate: Date! @default(expr: \"request.time\")\n}\n"}]}}
+[debug] [2026-04-09T15:01:37.712Z] <<< [apiv2][status] PATCH https://firebasedataconnect.googleapis.com/v1/projects/control-tareas-5b-1868c/locations/us-central1/services/tareas-app-5b/schemas/main 500
+[debug] [2026-04-09T15:01:37.712Z] <<< [apiv2][body] PATCH https://firebasedataconnect.googleapis.com/v1/projects/control-tareas-5b-1868c/locations/us-central1/services/tareas-app-5b/schemas/main {"error":{"code":500,"message":"An internal error has occurred (b4c093f7-9bef-45f4-a34f-41a7116bd159)","status":"INTERNAL"}}
+[error] 
+[error] Error: Request to https://firebasedataconnect.googleapis.com/v1/projects/control-tareas-5b-1868c/locations/us-central1/services/tareas-app-5b/schemas/main?allowMissing=true&validateOnly=false had HTTP Error: 500, An internal error has occurred (b4c093f7-9bef-45f4-a34f-41a7116bd159)
+[debug] [2026-04-09T15:01:37.849Z] Error Context: {
+  "body": {
+    "error": {
+      "code": 500,
+      "message": "An internal error has occurred (b4c093f7-9bef-45f4-a34f-41a7116bd159)",
+      "status": "INTERNAL"
+    }
+  },
+  "response": {
+    "statusCode": 500
+  }
+}

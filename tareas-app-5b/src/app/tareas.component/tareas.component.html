@@ -1,0 +1,86 @@
+<div class="container mt-4">
+ 
+  <h2 class="text-center mb-4 text-warning">Gestión de Tareas</h2>
+ 
+  <div class="card p-3 mb-4">
+ 
+    <h4>Agregar Tarea</h4>
+ 
+    <input class="form-control mb-2" placeholder="Título" [(ngModel)]="nuevaTarea.titulo">
+ 
+    <input class="form-control mb-2" placeholder="Descripción" [(ngModel)]="nuevaTarea.descripcion">
+ 
+    <button class="btn btn-primary" (click)="agregarTarea()">
+      Agregar
+    </button>
+ 
+  </div>
+ 
+ 
+  @if (tareas.length > 0) {
+ 
+  <table class="table table-striped">
+ 
+    <thead class="table-dark">
+      <tr>
+        <th>Título</th>
+        <th>Descripción</th>
+        <th>Estado</th>
+        <th>Acciones</th>
+      </tr>
+    </thead>
+ 
+    <tbody>
+ 
+      @for (tarea of tareas; track tarea.id) {
+      <tr>
+ 
+        <td>{{tarea.titulo}}</td>
+        <td>{{tarea.descripcion}}</td>
+        <td>{{tarea.estado}}</td>
+ 
+        <td>
+          <button class="btn btn-warning btn-sm me-2" (click)="editarTarea(tarea)">
+            Editar
+          </button>
+ 
+          <button class="btn btn-danger btn-sm" (click)="eliminarTarea(tarea.id)">
+            Eliminar
+          </button>
+        </td>
+ 
+      </tr>
+ 
+      }
+ 
+    </tbody>
+ 
+  </table>
+ 
+  } @else {
+ 
+  <div class="alert alert-info">
+    No hay tareas registradas
+  </div>
+ 
+  }
+ 
+ 
+  @if (tareaEditando) {
+ 
+  <div class="card p-3 mt-4">
+    <h4>Editar Tarea</h4>
+ 
+    <input class="form-control mb-2" [(ngModel)]="tareaEditando.titulo">
+    <input class="form-control mb-2" [(ngModel)]="tareaEditando.descripcion">
+    <select class="form-control mb-2" [(ngModel)]="tareaEditando.estado">
+      <option>Pendiente</option>
+      <option>Completada</option>
+    </select>
+ 
+    <button class="btn btn-success" (click)="actualizarTarea()">
+      Actualizar
+    </button>
+  </div>
+  }
+</div>

@@ -1,0 +1,23 @@
+<div class="container d-flex justify-content-center my-5">
+    <div class="card p-4 shadow-sm" style="width: 25rem;">
+        <h3 class="text-center mb-4">Iniciar Sesión</h3>
+        <form #f="ngForm"(ngSubmit)="f.valid && login(f)">
+            <!-- mensaje de error -->
+            <div *ngIf="errorMessage" class="alert alert-danger mb-3" role="alert">
+                {{ errorMessage }}
+            </div>
+            <!-- campo del email -->
+             <div class="mb-3">
+                <input type="email" id="email" name="email" 
+                placeholder="Email" class="form-control" ngModel required>
+             </div>
+             <!-- campo contraseña -->
+             <div class="mb-3">
+                <input type="password" id="password" name="password" 
+                placeholder="Contraseña" class="form-control" ngModel required>
+             </div>
+             <!-- boton de submit -->
+                 <button type="submit" class="btn btn-primary w-100" [disabled]="!f.valid">Ingresar</button>
+        </form>
+    </div>
+</div>

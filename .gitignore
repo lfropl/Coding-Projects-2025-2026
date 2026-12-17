@@ -1,0 +1,13 @@
+# Angular y Node (ignora el node_modules general y los de cada proyecto)
+node_modules/
+**/node_modules/
+**/dist/
+**/.angular/
+
+# Python (para tu carpeta practicas python)
+**/venv/
+**/.venv/
+**/__pycache__/
+
+# Basura de macOS
+.DS_Store

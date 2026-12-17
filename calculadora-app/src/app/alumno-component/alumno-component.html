@@ -1,0 +1,12 @@
+<div class="container">
+    <h2 class="text-warning"> Lista de Alumnos</h2>
+    <ul>
+        @for(alumno of alumnos; track alumno.id){
+            <li>
+               {{alumno.nombre}} {{alumno.promedio}} 
+            </li>
+
+        }
+    </ul>
+
+</div>

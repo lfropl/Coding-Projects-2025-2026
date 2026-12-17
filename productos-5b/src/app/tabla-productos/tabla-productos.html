@@ -1,0 +1,70 @@
+<div class="container mt-4">
+  <h2 class="text-center mb-4 text-warning">Gestión de Productos</h2>
+
+  <div class="card p-3 mb-4">
+    <h4 class="text-center">Agregar Nuevo Producto</h4>
+
+    <input
+      class="form-control mb-2"
+      placeholder="Producto"
+      [(ngModel)]="nuevoProducto.descripcion"
+    />
+    <input
+      class="form-control mb-2"
+      type="number"
+      placeholder="Precio"
+      [(ngModel)]="nuevoProducto.precio"
+      min="0"
+    />
+    <button class="btn btn-success w-100" (click)="agregarProducto()">
+      Agregar Producto
+    </button>
+  </div>
+
+  @if (productos.length > 0) {
+  <table class="table table-striped">
+    <thead class="table-dark">
+      <tr>
+        <th>Producto</th>
+        <th>Precio</th>
+        <th>Acciones</th>
+      </tr>
+    </thead>
+    <tbody>
+      @for (producto of productos; track producto.id) {
+      <tr>
+        @if (productoEditando && producto.id && editandoId === producto.id) {
+        <td>
+          <input class="form-control" [(ngModel)]="productoEditando.descripcion" />
+        </td>
+        <td>
+          <input class="form-control" type="number" [(ngModel)]="productoEditando.precio" />
+        </td>
+        <td>
+          <button class="btn btn-success btn-sm me-2" (click)="actualizarProducto()">
+            Actualizar
+          </button>
+          <button class="btn btn-secondary btn-sm" (click)="cancelarEdicion()">
+            Cancelar
+          </button>
+        </td>
+        } @else {
+        <td>{{ producto.descripcion }}</td>
+        <td>${{ producto.precio }}</td>
+        <td>
+          <button class="btn btn-primary btn-sm me-2" (click)="editarProducto(producto)">
+            Editar
+          </button>
+          <button class="btn btn-danger btn-sm" (click)="eliminarProducto(producto.id || '')">
+            Eliminar
+          </button>
+        </td>
+        }
+      </tr>
+      }
+    </tbody>
+  </table>
+  } @else {
+  <div class="alert alert-info">No hay productos registrados.</div>
+  }
+</div>

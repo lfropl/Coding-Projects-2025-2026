@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CloudStore - Productos</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 640px; margin: 2rem auto; padding: 0 1rem; color: #222; }
+    h1 { margin-bottom: .25rem; }
+    p.sub { color: #666; margin-top: 0; }
+    table { width: 100%; border-collapse: collapse; margin-top: 1rem; }
+    th, td { text-align: left; padding: .6rem .8rem; border-bottom: 1px solid #ddd; }
+    th { background: #f3f3f3; }
+    #estado { margin-top: 1rem; }
+    .error { color: #b00020; }
+  </style>
+</head>
+<body>
+  <h1>CloudStore</h1>
+  <p class="sub">Productos recuperados desde Firebase Firestore</p>
+
+  <table>
+    <thead>
+      <tr><th>Nombre</th><th>Precio</th><th>Categoría</th></tr>
+    </thead>
+    <tbody id="tabla"></tbody>
+  </table>
+  <p id="estado">Cargando productos...</p>
+
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+    import { getFirestore, collection, getDocs } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+
+    const firebaseConfig = {
+      apiKey: "AIzaSyAqpTU2P3Y2Z20z8KsfzVpzAK1k2CYPgrk",
+      authDomain: "pedidos-comida-a7a09.firebaseapp.com",
+      projectId: "pedidos-comida-a7a09",
+      storageBucket: "pedidos-comida-a7a09.firebasestorage.app",
+      messagingSenderId: "171856183455",
+      appId: "1:171856183455:web:0ba022e7ebfdf93174e2aa"
+    };
+
+    const app = initializeApp(firebaseConfig);
+    const db = getFirestore(app);
+
+    const tabla = document.getElementById("tabla");
+    const estado = document.getElementById("estado");
+
+    try {
+      const snapshot = await getDocs(collection(db, "Productos"));
+      if (snapshot.empty) {
+        estado.textContent = "La colección Productos está vacía.";
+      } else {
+        snapshot.forEach((doc) => {
+          const p = doc.data();
+          const fila = document.createElement("tr");
+          [p.nombre, "$" + p.precio, p.categoria].forEach((valor) => {
+            const td = document.createElement("td");
+            td.textContent = valor;
+            fila.appendChild(td);
+          });
+          tabla.appendChild(fila);
+        });
+        estado.textContent = "Conexión correcta: " + snapshot.size + " productos recuperados de la base de datos.";
+      }
+    } catch (error) {
+      estado.className = "error";
+      estado.textContent = "Error de conexión: " + error.code + " - " + error.message;
+      console.error(error);
+    }
+  </script>
+</body>
+</html>

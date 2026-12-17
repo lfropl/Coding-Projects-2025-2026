@@ -1,0 +1,28 @@
+.titulo-principal {
+  color: goldenrod;
+  font-weight: bold;
+  font-size: 2rem;
+}
+
+.list-group-item {
+  background-color: rgba(255, 255, 255, 0.05);
+  color: white;
+  border-color: rgba(255, 255, 255, 0.15);
+  font-size: 1.1rem;
+}
+
+.form-control {
+  background-color: rgba(255, 255, 255, 0.08);
+  color: white;
+}
+
+.form-control::placeholder {
+  color: #aaaaaa;
+}
+
+.form-control:focus {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: white;
+  box-shadow: none;
+  border-color: #5a5aff;
+}

@@ -1,0 +1,87 @@
+<div class="feed-wrapper">
+
+  <header class="feed-header">
+    <div class="header-inner">
+      <span class="logo">&#9670; Red Social</span>
+      <span class="tagline">Todo lo que está pasando</span>
+    </div>
+  </header>
+
+  <div class="content">
+
+    <!-- FORMULARIO -->
+    <div class="compose-box">
+      <div class="compose-inner">
+        <div class="compose-avatar">+</div>
+        <div class="compose-fields">
+          <input
+            class="input-nombre"
+            type="text"
+            placeholder="Tu nombre"
+            [(ngModel)]="nuevoNombre"
+            maxlength="40"
+          />
+          <textarea
+            class="input-mensaje"
+            placeholder="¿Qué está pasando?"
+            [(ngModel)]="nuevoMensaje"
+            maxlength="280"
+            rows="3"
+          ></textarea>
+          <div class="compose-footer">
+            <span class="chars" [class.danger]="charsRestantes < 20">
+              {{ charsRestantes }}
+            </span>
+            <button
+              class="publish-btn"
+              [disabled]="!formularioValido"
+              (click)="publicar()"
+            >
+              Publicar
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FEED VACÍO -->
+    <div class="empty-state" *ngIf="posts.length === 0">
+      <p>Aún no hay publicaciones. ¡Sé el primero!</p>
+    </div>
+
+    <!-- FEED -->
+    <main class="feed" *ngIf="posts.length > 0">
+      <article class="post-card" *ngFor="let post of posts">
+
+        <div class="post-header">
+          <div class="avatar" [style.background]="getAvatarColor(post)">
+            {{ getInitial(post) }}
+          </div>
+          <div class="post-meta">
+            <span class="username">{{ getAuthor(post) }}</span>
+            <span class="post-time">ahora</span>
+          </div>
+        </div>
+
+        <div class="post-body">
+          <p class="post-text">{{ post.body }}</p>
+        </div>
+
+        <div class="post-actions">
+          <button
+            class="like-btn"
+            [class.liked]="isLiked(post.id)"
+            (click)="toggleLike(post.id)"
+          >
+            <span class="heart">{{ isLiked(post.id) ? '❤️' : '🤍' }}</span>
+            <span class="like-count">{{ likes[post.id] }}</span>
+          </button>
+          <span class="action-btn">💬 Comentar</span>
+          <span class="action-btn">↑ Compartir</span>
+        </div>
+
+      </article>
+    </main>
+
+  </div>
+</div>
